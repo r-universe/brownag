@@ -23,4 +23,4 @@
 [submodule "rxet"]
 	path = rxet
 	url = https://github.com/brownag/rxet
-	branch = *release
+	branch = v0.4.0
