@@ -20,3 +20,7 @@
 [submodule "rgeowheels"]
 	path = rgeowheels
 	url = https://github.com/brownag/rgeowheels
+[submodule "rxet"]
+	path = rxet
+	url = https://github.com/brownag/rxet
+	branch = *release
